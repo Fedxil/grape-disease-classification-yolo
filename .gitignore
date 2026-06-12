@@ -1,0 +1,6 @@
+*.zip
+*.pt
+grape-leaf-dataset/
+drive/
+sample_data/
+.config/
